@@ -38,6 +38,11 @@ Class name: NotificationActionsHelper
 
 Method name: send_notification_with_template
 
-Internal data: {"title": "Access Request notification", "template_id": "5"}. Title will appear as title of notification and body of template referenced here appears as the body of notification.
+Internal data: {"title": "Access Request notification", "template_id": "5"}. Title will appear as title of notification and body of template referenced here appears as the body of notification. Template Id is the id you wrote down in step 1.
+
+**4- Create/Edit transition and assign the action to it. Go to _Admin Panel_ > _Workflow definitions_ > _Transitions_**
+
+In the edit/create page just find the action you just created and assign it to transition.
+
 
 
