@@ -8,7 +8,7 @@ _Name:_ Organization reply timeout notification template
 
 _Template Type:_ Reminder
 
-leave out versions and sector empty and save the template.
+leave out versions and sector empty and save the template. In the list of templates page remember or write down somewhere the **id** of the template you just created.
 
 **2- Go to _Admin Panel_ > _Template Engine_ > _Template Versions_**
 
@@ -25,3 +25,19 @@ Active: true
 Language: :en You should use symbolized version of languages for example: :nl, :fr, ...
 
 Click on the Save button.
+
+**3- Go to _Admin Panel_ > _Actions_**
+
+Click on the "__+ Add new__". Create new code action by filling the fields:
+
+Name: Send Timeout Notification
+
+Description: Sends organization time out notification to user
+
+Class name: NotificationActionsHelper
+
+Method name: send_notification_with_template
+
+Internal data: {"title": "Access Request notification", "template_id": "5"}. Title will appear as title of notification and body of template referenced here appears as the body of notification.
+
+
